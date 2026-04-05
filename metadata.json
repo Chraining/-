@@ -1,0 +1,5 @@
+{
+  "name": "色彩排序挑战 (Ball Sort Challenge)",
+  "description": "一个具有挑战性的色彩排序游戏。通过移动小球，将横向排列的颜色转换为纵向排列，使每个试管中只有一种颜色。",
+  "requestFramePermissions": []
+}
